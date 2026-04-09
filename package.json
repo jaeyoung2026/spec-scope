@@ -1,0 +1,13 @@
+{
+  "name": "spec-scope",
+  "version": "1.0.0",
+  "description": "Auto-discover specs, visualize flows, report coverage gaps",
+  "type": "module",
+  "bin": {
+    "spec-scope": "./bin/cli.mjs"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.4.1"
+  }
+}
